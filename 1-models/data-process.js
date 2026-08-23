@@ -2,7 +2,7 @@ var isAndroid = kendo.support.mobileOS.android;
 
 //var apiSite = (useLocalAPIs)?'http://localhost:5000':'https://hwbmi-api.herokuapp.com/';
 //var apiSite = (useLocalAPIs)?'http://localhost:5000':'https://twej-hwbmi.herokuapp.com/';
-var apiSite = (useLocalAPIs)?'http://localhost:5000':'https://makerkang.com:5000/';
+var apiSite = (useLocalAPIs)?'http://localhost:5000':'https://app3.makerkang.com/';
 console.log(apiSite);
 
 var measurementSource = new kendo.data.DataSource({
